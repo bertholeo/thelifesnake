@@ -296,7 +296,18 @@ while True:
         snake.got_apple = True
         apple = Apple(snake)
 
+    if not game_on:
+        pause_text = BIG_FONT.render("Paused", True, SCORE_COLOR, ARENA_COLOR)
+        pause_rect = pause_text.get_rect(center=(WIDTH // 2, HEIGHT // 2))
+        pause_background = arena.subsurface(pause_rect).copy()
+        arena.blit(pause_text, pause_rect)
+
     # Show this frame and limit how often the loop runs. GAME_SPEED
     # currently controls both drawing and movement.
     pygame.display.update()
+
+    # Restore the arena so the pause indicator does not persist in other screens.
+    if not game_on:
+        arena.blit(pause_background, pause_rect)
+
     clock.tick(GAME_SPEED)
