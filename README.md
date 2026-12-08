@@ -41,7 +41,7 @@ For the programming assignment and its objectives, see
 Contributing
 ------------
 
-Contributions toTheLifeSnake itself are welcome. Please read
+Contributions to TheLifeSnake itself are welcome. Please read
 [`CONTRIBUTING.md`](CONTRIBUTING.md) before getting started.
 
 If you use TheLifeSnake as the basis for a programming exercise, follow the
